@@ -1,0 +1,5 @@
+.env
+node_modules
+
+
+#these things will not be part of image
