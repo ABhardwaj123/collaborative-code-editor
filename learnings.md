@@ -10,14 +10,14 @@ Dockerfile - instructions for Docker image
 Docker Image - template with application and its environment
 Docker Container - running instance of Docker image
 
-##For creating image(backend is image name)
+- For creating image(backend is image name)
 docker build . -t backend 
  
 
-##To run the image(runs the CMD line in dockerfile)
+- To run the image(runs the CMD line in dockerfile)
 docker run backend 
 
-##Assigning port 4000 of user's machine for image (3000 is port inside the container)
+- Assigning port 4000 of user's machine for image (3000 is port inside the container)
 docker run -p 4000:3000 backend 
 
 
@@ -77,3 +77,29 @@ Extra components of AWS Networkings:
     they control incoming and outgoing traffic
 
 4. Application Load Balancers
+
+
+
+
+Docker Extras:
+
+Docker compose is used to run multiple Docker containers together using one file and one command
+docker-compose.yml is written for it
+
+command:
+docker compose up --build
+
+
+docker compose down
+- stops and removes all the containers
+
+
+
+Docker networking: allows containers to communicate with each other
+
+- to view all networks available
+docker network ls
+
+bridge - default
+host - same network as host
+none- doesn't connect to any network
